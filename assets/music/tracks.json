@@ -1,0 +1,21 @@
+{
+  "_generatedAt": "2026-12-13T13:32:04",
+  "tracks": [
+    {
+      "src": "./assets/music/cachalot%20%232016%20%5Bprod.%20onda%20andar%5D.mp3",
+      "title": "cachalot #2016 [prod. onda andar]"
+    },
+    {
+      "src": "./assets/music/moR%20th3%20%23STranger%20%2B%20onda%20andar.mp3",
+      "title": "moR th3 #STranger + onda andar"
+    },
+    {
+      "src": "./assets/music/red%20weather%20%5Bprod.%20onda%20andar%5D.mp3",
+      "title": "red weather [prod. onda andar]"
+    },
+    {
+      "src": "./assets/music/sleep%20mode%20%5Bprod.%20onda%20andar%5D.mp3",
+      "title": "sleep mode [prod. onda andar]"
+    }
+  ]
+}
